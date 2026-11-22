@@ -1,0 +1,13 @@
+The term sounds complicated. The core idea is simpler than most people think.
+
+In this carousel:
+→ Layers of simple units
+→ Inputs become outputs
+→ Connections get adjusted
+→ Powerful, but hard to explain
+
+Save it for later and share it with someone on your team.
+
+Which idea was new to you? Comment the number
+
+#LearnAIWithDoyin #AIConcepts #NeuralNetworks #AIExplained

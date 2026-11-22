@@ -1,0 +1,12 @@
+Before you type a word, an AI may already have been given instructions. Here is how that works.
+
+01 | Instructions before you type
+02 | It sets the role and tone
+03 | You can do a version
+04 | It is not magic
+
+Save this and send it to someone who needs it.
+
+Which idea was new to you? Comment the number 👇
+
+#LearnAIWithDoyin #AIConcepts #PromptEngineering #AIExplained #AIForBeginners
