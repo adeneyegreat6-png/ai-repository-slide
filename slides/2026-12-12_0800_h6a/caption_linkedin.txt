@@ -1,0 +1,13 @@
+You will not see them, but they help many AI tools understand what you mean. Here is the idea.
+
+In this carousel:
+→ Meaning as numbers
+→ Similar things sit close
+→ Search by meaning
+→ A building block
+
+Save it for later and share it with someone on your team.
+
+Which idea was new to you? Comment the number
+
+#LearnAIWithDoyin #AIConcepts #Embeddings #AIExplained

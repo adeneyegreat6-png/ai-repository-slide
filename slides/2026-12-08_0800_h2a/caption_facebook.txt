@@ -1,0 +1,12 @@
+You use one every time you chat with an AI. Here is what a large language model really is.
+
+01 | Trained on lots of text
+02 | Predicts the next word
+03 | Responds to your prompt
+04 | Fluent, but not always right
+
+Save this and send it to someone who needs it.
+
+Which idea was new to you? Comment the number 👇
+
+#LearnAIWithDoyin #AIConcepts #LLM #AIExplained #AIForBeginners

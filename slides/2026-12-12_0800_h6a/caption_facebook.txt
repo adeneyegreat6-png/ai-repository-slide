@@ -1,0 +1,12 @@
+You will not see them, but they help many AI tools understand what you mean. Here is the idea.
+
+01 | Meaning as numbers
+02 | Similar things sit close
+03 | Search by meaning
+04 | A building block
+
+Save this and send it to someone who needs it.
+
+Which idea was new to you? Comment the number 👇
+
+#LearnAIWithDoyin #AIConcepts #Embeddings #AIExplained #AIForBeginners

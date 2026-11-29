@@ -1,0 +1,12 @@
+It sits behind recommendations, spam filters, and chatbots. Here is the idea in four steps.
+
+01 | Learning from examples
+02 | Training data matters
+03 | Predictions, not certainty
+04 | Part of wider AI
+
+Save this and send it to someone who needs it.
+
+Which idea was new to you? Comment the number 👇
+
+#LearnAIWithDoyin #AIConcepts #MachineLearning #AIExplained #AIForBeginners
