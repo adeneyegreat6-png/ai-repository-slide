@@ -1,0 +1,13 @@
+You may have seen the word in AI settings. Here is what a token is, in plain language.
+
+In this carousel:
+→ Text is split into pieces
+→ Tokens are not words
+→ Length has limits
+→ Why it matters
+
+Save it for later and share it with someone on your team.
+
+Which idea was new to you? Comment the number
+
+#LearnAIWithDoyin #AIConcepts #Tokens #AIExplained
