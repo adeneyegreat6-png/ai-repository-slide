@@ -1,0 +1,13 @@
+A model can score perfectly on practice and still fail in real life. Here is why.
+
+In this carousel:
+→ Memorizing the examples
+→ Why it happens
+→ How to spot it
+→ How to reduce it
+
+Save it for later and share it with someone on your team.
+
+Which idea was new to you? Comment the number
+
+#LearnAIWithDoyin #AIConcepts #Overfitting #MachineLearning
